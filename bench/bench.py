@@ -48,7 +48,7 @@ def env_info():
         "dirty": bool(sh("git", "status", "--porcelain", "--untracked-files=no")),
         "toolchain": sh("arm-none-eabi-gcc", "--version").splitlines()[0],
         "renode": pathlib.Path(os.environ.get("RENODE_BIN", "renode")).as_posix().split("renode-")[-1].split("/")[0],
-        "freertos": sh("git", "describe", "--tags", cwd=ROOT / "third_party/FreeRTOS-Kernel"),
+        "freertos": sh("git", "describe", "--tags", "--always", cwd=ROOT / "third_party/FreeRTOS-Kernel"),
         "python": platform.python_version(),
         "host_os": f"{platform.system()} {platform.release()} {platform.machine()}",
         "firmware": {"default_rate_hz": 1000, "batch": 10, "baud": 921600, "ring": 128, "pool": 4,

@@ -1,9 +1,8 @@
 # PRD §25 nightly: long fuzz, full Renode suite, soak + emulated benchmarks.
 name: nightly
 
+# Manual only (Actions tab -> nightly -> Run workflow). Re-add `schedule: [{cron: "17 3 * * *"}]` to run nightly.
 on:
-  schedule:
-    - cron: "17 3 * * *"
   workflow_dispatch:
 
 permissions:
