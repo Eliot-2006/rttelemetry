@@ -3,7 +3,7 @@
 **Real-time sensor telemetry firmware for the STM32F407, in C11 on FreeRTOS. Every sample is
 either delivered or counted as dropped at the layer that dropped it.**
 
-[![CI](https://github.com/Eliot-2006/rttelemetry/actions/workflows/ci.yml/badge.svg)](https://github.com/Eliot-2006/rttelemetry/actions/workflows/ci.yml)
+[![CI](https://github.com/eliotboda/rttelemetry/actions/workflows/ci.yml/badge.svg)](https://github.com/eliotboda/rttelemetry/actions/workflows/ci.yml)
 
 The firmware samples four ADC channels and an LSM6DSO IMU, and streams COBS-framed, CRC-checked
 telemetry over UART to a Python host decoder. It runs entirely from static memory (heap: 0 bytes).
@@ -83,7 +83,7 @@ Actions.
 ## Quickstart
 
 ```sh
-git clone --recursive https://github.com/Eliot-2006/rttelemetry && cd rttelemetry
+git clone --recursive https://github.com/eliotboda/rttelemetry && cd rttelemetry
 make bootstrap   # pinned Arm GNU 15.2, Renode 1.17.0, Python venv -> ~/.cache/rttelemetry-tools
 make demo        # ~35 s: live dashboard, faults injected, watchdog reset, conservation check
 make test        # host unit, TSan stress and Python tests
